@@ -1,0 +1,25 @@
+name: cv_assessment
+channels:
+  - pytorch
+  - nvidia
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.10
+  - pytorch
+  - torchvision
+  - torchaudio
+  - pytorch-cuda=11.8
+  - opencv
+  - numpy
+  - matplotlib
+  - tqdm
+  - pyyaml
+  - ipykernel
+  - notebook
+  - pip
+  - pip:
+      - ultralytics # For YOLOv8-seg (optional but recommended)
+      - cv-bridge
+      - numpy-ros
+      - ros-humble-rclpy # Note: Requires external ROS2 installation for full support
