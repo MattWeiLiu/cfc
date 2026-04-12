@@ -22,7 +22,8 @@ setup(
     tests_require=['pytest'],
     entry_points={
         'console_scripts': [
-            'rgbt_subscriber_node = rgbt_processor.rgbt_subscriber_node:main'
+            'rgbt_subscriber_node = rgbt_processor.rgbt_subscriber_node:main',
+            'inference_node = rgbt_processor.inference_node:main'
         ],
     },
 )
